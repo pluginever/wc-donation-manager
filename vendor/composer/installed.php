@@ -3,7 +3,7 @@
         'name' => 'pluginever/wc-donation-manager',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'd8f73d6094743ee00f4c0b4502e6e666e333211f',
+        'reference' => 'b0f9b723212c94c4ead651dc9e1145fa581fff2e',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'pluginever/wc-donation-manager' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'd8f73d6094743ee00f4c0b4502e6e666e333211f',
+            'reference' => 'b0f9b723212c94c4ead651dc9e1145fa581fff2e',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

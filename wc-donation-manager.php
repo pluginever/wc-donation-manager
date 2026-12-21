@@ -3,9 +3,9 @@
  * Plugin Name:          Donation Manager
  * Plugin URI:           https://pluginever.com/plugins/woocommerce-donation-manager-pro/
  * Description:          Easily manage and collect donations with WooCommerce. It provides a seamless solution for receiving donations for charitable organizations, non-profits, or businesses supporting a cause.
- * Version:              1.2.1
+ * Version:              1.2.2
  * Requires at least:    5.2
- * Tested up to:         7.1
+ * Tested up to:         7.2
  * Requires PHP:         7.4
  * Author:               PluginEver
  * Author URI:           https://pluginever.com/
@@ -14,7 +14,7 @@
  * Text Domain:          wc-donation-manager
  * Domain Path:          /languages
  * WC requires at least: 6.0
- * WC tested up to:      11.0
+ * WC tested up to:      11.2
  * Requires Plugins:     woocommerce
  *
  * @link                 https://pluginever.com
@@ -47,7 +47,7 @@ require_once __DIR__ . '/vendor/autoload.php';
 require_once __DIR__ . '/includes/functions.php';
 
 $data = array(
-	'version'      => '1.2.1',
+	'version'      => '1.2.2',
 	'name'         => 'Donation Manager',
 	'settings_url' => admin_url( 'admin.php?page=wcdm-settings' ),
 	'support_url'  => 'https://pluginever.com/support/',
